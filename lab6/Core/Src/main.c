@@ -288,8 +288,10 @@ int main(void)
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  while (1)
+  int a = 0;
+  while (a<3)
   {
+	  a++;
 	  CS43L22_Beep(A5, 600);
 	  CS43L22_Beep(A5, 600);
 	  CS43L22_Beep(A5, 600);
